@@ -1,15 +1,15 @@
 {
-  "version": "v1.0.12",
-  "notes": "Akıllı Tahta Kiosk v1.0.12 otomatik güncellemesi.",
-  "pub_date": "2026-10-01T18:25:33Z",
+  "version": "1.0.14",
+  "notes": "Akıllı Tahta Kiosk v1.0.14 otomatik güncellemesi.",
+  "pub_date": "2026-12-17T18:04:09.282Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "",
-      "url": "https://github.com/sergennkeles/AkilliOkul-Releases/releases/download/v1.0.12/e-kilit_1.0.12_x64_en-US.msi.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSb1hNQWZHampEZFRuSVZ6NHFueldGS1JuaDJBdWp1MkFHWDEra1pYbXRGbXp0RXpNS1FLOFVhWUtWQWdIa2tyTUFKdEFwNkliek1tV0YxYUdwNzN3N3NmK3J4bDlSZVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTMwNjE2CWZpbGU6ZS1raWxpdF8xLjAuMTRfeDY0LXNldHVwLmV4ZQpUME9tWG5TbDJlZFRTelRqZGdianp4clc0Vy9mRnVaVzFWMk9JVlRYeVNyMU4rMVN2eFgwYmZjNGxxTmhaeDRMTTZGWXl1KzRDdzQvRWoxc1BjdDVDQT09Cg==",
+      "url": "https://github.com/sergennkeles/AkilliOkul-Releases/releases/download/v1.0.14/e-kilit_1.0.14_x64-setup.exe"
     },
     "linux-x86_64": {
-      "signature": "",
-      "url": "https://github.com/sergennkeles/AkilliOkul-Releases/releases/download/v1.0.12/e-kilit_1.0.12_amd64.AppImage.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSb1hNQWZHampEZFFJanFhcjRvVkV3elhGL1gzN2FTWUZzUkJ1U0E2MEVTZGw0QWhPbXBhMnlCNjVnajgyRG9OM2E1cU1ZUUtSTk9RdWFDRTN5ZUZmV2JNLzhxTTlVMXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTMwNTI1CWZpbGU6ZS1raWxpdF8xLjAuMTRfYW1kNjQuQXBwSW1hZ2UKVHUyMGJxREFUN054NkdCZlVjRGR1NTRpYTk5KzRWZVNoUjkyR0tsVTBrK1RGaGNnTnNaUkNocWNzZGttRUpVYzVsUjRYNzZnVmZBaG1YS1kzMk1SQkE9PQo=",
+      "url": "https://github.com/sergennkeles/AkilliOkul-Releases/releases/download/v1.0.14/e-kilit_1.0.14_amd64.AppImage"
     }
   }
 }
