@@ -1,15 +1,15 @@
 {
-  "version": "1.0.17",
-  "notes": "Akıllı Tahta Kiosk v1.0.17 otomatik güncellemesi.",
-  "pub_date": "2026-12-27T19:18:00.638Z",
+  "version": "1.0.18",
+  "notes": "Akıllı Tahta Kiosk v1.0.18 otomatik güncellemesi.",
+  "pub_date": "2026-12-29T19:39:36.773Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSb1hNQWZHampEZFNZL21lbjBjSTdyMVZXR1I3YTU1cVkvd09tYkM3cTJlZVhvTkpWTUZUQnp1cVBTN0p3NTRiQi9ZaVlXV29Jb0c3eFEyUVN5dEd4T2JDamVrQzlFbFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk5MDQ2CWZpbGU6ZS1raWxpdF8xLjAuMTdfeDY0LXNldHVwLmV4ZQpWOUxHOWJwOXEzVHRndHczNzFqVEhBMTlBcW9LQ01mY05UdjdXajBmV3VtTFVLaThhSEQyaUxkbWRQdkFwaHZ6cW1QNS9sYnNGbFhXZjFtcUI4bk5Cdz09Cg==",
-      "url": "https://github.com/sergennkeles/AkilliOkul-Releases/releases/download/v1.0.17/e-kilit_1.0.17_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSb1hNQWZHampEZGJpeXdZNDkyYUx6elVoOWs0TzUyc3RHNlZpMW1oeCtzKy9zTGFZNVdvREVQUmRkTk0xZHJrbVBsWThxRzBlL3dkZHZnMGdyakE3VC9rMGZIVEQrUFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTczMTIzCWZpbGU6ZS1raWxpdF8xLjAuMThfeDY0LXNldHVwLmV4ZQppZStSV0toV3BQc1hERGFzNnE2ZWRodzRZUlRqdjA5dnVhUVA5TGl3SUtQTDRhWGtTKy8wWjYzTWtST1lqZzNHREFyKzJQaTNkc29OU1NqUHhqVXBDdz09Cg==",
+      "url": "https://github.com/sergennkeles/AkilliOkul-Releases/releases/download/v1.0.18/e-kilit_1.0.18_x64-setup.exe"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSb1hNQWZHampEZGNCc0lpQ3RteEdJSFJrQWVobmlaUEpqVUxkL0RzQno2UTByUEhOY3pVUWJoMmF1dVB1U0JpTEo5d08zSDVBalVCc1dZdVBrNlErMHNkYkdmVkxqUVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk4NTI0CWZpbGU6ZS1raWxpdF8xLjAuMTdfYW1kNjQuQXBwSW1hZ2UKRlF4czJMdGpGN2Zyd1ZYZWEyeGpjenhXNExUd3k1S0F0K1dqd1U2STJLUWZrZUM5eGZwQkVSWVNXYjR0c0g3aHdETTA3OXc2alZZOURYNkVZbXpkQUE9PQo=",
-      "url": "https://github.com/sergennkeles/AkilliOkul-Releases/releases/download/v1.0.17/e-kilit_1.0.17_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSb1hNQWZHampEZFR3am5kU0pOUnZPVXYweXNZUU1YYmNtTFVTL3M1eHVhdGphLzhVaGVmK1JOcDFub0t6ZmlQd2h4SDhCdWJhazlFV0UvK3ovVlpNRm0rQU5OVVg4N1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTcyNjc5CWZpbGU6ZS1raWxpdF8xLjAuMThfYW1kNjQuQXBwSW1hZ2UKNWFSMlo4Z1ZId3djVWhGQTE3cXQ0MVBLMCtLbDQrOGdrQzgwSzB2TlJ4Mms4OE9RcTEzSkg2eEVGYVg4MmpNaWJFaWxGZjlyRCtRL0pNM3ZjZ0Z6QkE9PQo=",
+      "url": "https://github.com/sergennkeles/AkilliOkul-Releases/releases/download/v1.0.18/e-kilit_1.0.18_amd64.AppImage"
     }
   }
 }
